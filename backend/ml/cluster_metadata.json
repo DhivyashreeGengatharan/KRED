@@ -1,0 +1,97 @@
+{
+  "0": {
+    "name": "Balanced Planner",
+    "description": "Maintains a healthy balance between savings, investments, and discretionary spending with an adequate emergency fund.",
+    "recommendations": [
+      "Increase your investment rate by 5% through automatic SIPs.",
+      "Audit your subscription services to find extra cash to save.",
+      "Target building your emergency fund to 6 months."
+    ],
+    "centroid": {
+      "income": 71676.69288597438,
+      "expenses": 48241.41579347572,
+      "savings_rate": 31.88185577160552,
+      "investment_rate": 14.376865612849222,
+      "food_percent": 19.926417389656045,
+      "shopping_percent": 11.81472770704012,
+      "entertainment_percent": 12.338861865340416,
+      "emergency_fund_ratio": 3.8265582283781288
+    }
+  },
+  "1": {
+    "name": "Impulsive Spender",
+    "description": "Spends heavily on immediate discretionary categories (Food, Shopping, Entertainment) with little to no savings or emergency cushion.",
+    "recommendations": [
+      "Cap discretionary food delivery and shopping budgets by 20%.",
+      "Establish a 1-month basic cost emergency fund immediately.",
+      "Set up automatic transfers to a savings account on salary day."
+    ],
+    "centroid": {
+      "income": 46450.62288994324,
+      "expenses": 43088.51710704189,
+      "savings_rate": 4.502583464558089,
+      "investment_rate": 2.067944496130547,
+      "food_percent": 35.74418525382522,
+      "shopping_percent": 30.05585515712511,
+      "entertainment_percent": 24.563284534367774,
+      "emergency_fund_ratio": 0.5030917141947566
+    }
+  },
+  "2": {
+    "name": "Lifestyle Maximizer",
+    "description": "Enjoys a high income but spends a large portion on premium shopping and lifestyle categories, leaving minimal long-term savings.",
+    "recommendations": [
+      "Track fixed bills and set limits on luxury shopping and travel.",
+      "Automate savings of at least 15% of your income before spending.",
+      "Establish a dedicated 3-month basic living emergency fund."
+    ],
+    "centroid": {
+      "income": 162962.13647995668,
+      "expenses": 135659.77159220667,
+      "savings_rate": 17.301950220199842,
+      "investment_rate": 5.009328312866721,
+      "food_percent": 22.708090797678793,
+      "shopping_percent": 37.396945002273036,
+      "entertainment_percent": 27.56408942598825,
+      "emergency_fund_ratio": 1.5376499993629695
+    }
+  },
+  "3": {
+    "name": "Wealth Builder",
+    "description": "Maintains highly efficient savings and aggressively channels funds into productive investments with a solid financial cushion.",
+    "recommendations": [
+      "Consider tax-saving investment structures.",
+      "Diversify into international index funds or real estate.",
+      "Maintain your current high savings rate!"
+    ],
+    "centroid": {
+      "income": 118329.65750795054,
+      "expenses": 35615.27915719023,
+      "savings_rate": 69.25131501448959,
+      "investment_rate": 39.207143251838154,
+      "food_percent": 12.115558970929994,
+      "shopping_percent": 6.855872732215872,
+      "entertainment_percent": 7.082434699121279,
+      "emergency_fund_ratio": 8.151907324751113
+    }
+  },
+  "4": {
+    "name": "Risk Taker",
+    "description": "Allocates a very high percentage of income to investments, but has critical vulnerability due to lacking an emergency liquid fund.",
+    "recommendations": [
+      "Pause high-risk asset additions until you fund 3 months of emergency expenses.",
+      "Diversify portfolio into low-volatility liquid instruments.",
+      "Build a cash reserve to avoid premature liquidations during downturns."
+    ],
+    "centroid": {
+      "income": 67211.17458503289,
+      "expenses": 54777.540748827814,
+      "savings_rate": 17.21926761437449,
+      "investment_rate": 46.454733755439946,
+      "food_percent": 18.47179108685113,
+      "shopping_percent": 12.182425640685112,
+      "entertainment_percent": 12.573451233465406,
+      "emergency_fund_ratio": 0.46670224565824636
+    }
+  }
+}
